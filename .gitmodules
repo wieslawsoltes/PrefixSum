@@ -1,0 +1,3 @@
+[submodule "extern/vello"]
+	path = extern/vello
+	url = https://github.com/wieslawsoltes/vello.git
